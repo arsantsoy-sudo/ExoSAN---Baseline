@@ -1,7 +1,8 @@
 # ExoSAN — Baseline V1
 
 Autor: Tsoy Arsan
-Coautor: Darhan Shadykul
+Coautor: Darkhan Shadykul
+Scientific supervisor: Darkhan Shadykul
 
 <img width="1280" height="1024" alt="image" src="https://github.com/user-attachments/assets/d0f2b4cd-fedb-429f-af18-0347b2ec9c49" />
 
